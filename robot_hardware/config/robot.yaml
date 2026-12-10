@@ -1,0 +1,7 @@
+esp32_bridge_node:
+  ros__parameters:
+    port: "/dev/ttyUSB0"
+    baudrate: 115200
+
+    wheel_radius: 0.03
+    wheel_base: 0.20

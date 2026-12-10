@@ -34,5 +34,5 @@ constexpr float CPR_ENCODER = 13.0f;
 constexpr float TICKS_PER_REV = CPR_ENCODER * GEAR_RATIO;
 
 // Control
-constexpr uint32_t CONTROL_INTERVAL_MS = 20;
+constexpr uint32_t CONTROL_INTERVAL_MS = 50000;
 constexpr uint32_t TELEMETRY_INTERVAL_MS = 50;

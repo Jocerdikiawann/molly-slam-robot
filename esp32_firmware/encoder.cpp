@@ -27,11 +27,10 @@ void IRAM_ATTR isrEncoderLeft() {
 
   if (now - last_micros_l > 150) {
     if (gpio_get_level((gpio_num_t)PIN_ENC_L_B)) {
-      ticks_left++;
-    } else {
       ticks_left--;
+    } else {
+      ticks_left++;
     }
-
     last_micros_l = now;
   }
 

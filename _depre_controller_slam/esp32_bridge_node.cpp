@@ -1,13 +1,13 @@
+#include <cmath>
+#include <fcntl.h>
+#include <geometry_msgs/msg/twist.hpp>
+#include <nav_msgs/msg/odometry.hpp>
 #include <rclcpp/rclcpp.hpp>
 #include <sensor_msgs/msg/imu.hpp>
-#include <nav_msgs/msg/odometry.hpp>
-#include <geometry_msgs/msg/twist.hpp>
-#include <fcntl.h>
-#include <termios.h>
-#include <unistd.h>
 #include <sstream>
 #include <string>
-#include <cmath>
+#include <termios.h>
+#include <unistd.h>
 
 class Esp32BridgeNode : public rclcpp::Node {
 public:
@@ -20,38 +20,43 @@ public:
     int baud = this->get_parameter("baudrate").as_int();
 
     // Inisialisasi Publisher
-    imu_pub_ = this->create_publisher<sensor_msgs::msg::Imu>("/imu/data_raw", 20);
+    imu_pub_ =
+        this->create_publisher<sensor_msgs::msg::Imu>("/imu/data_raw", 20);
     odom_pub_ = this->create_publisher<nav_msgs::msg::Odometry>("/odom", 20);
 
     // Inisialisasi Subscriber cmd_vel
     cmd_sub_ = this->create_subscription<geometry_msgs::msg::Twist>(
-      "/cmd_vel", 10, std::bind(&Esp32BridgeNode::cmdVelCallback, this, std::placeholders::_1));
+        "/cmd_vel", 10,
+        std::bind(&Esp32BridgeNode::cmdVelCallback, this,
+                  std::placeholders::_1));
 
     // Setup Serial Port
     if (!setupSerial(port, baud)) {
-      RCLCPP_ERROR(this->get_logger(), "Gagal inisialisasi port: %s", port.c_str());
+      RCLCPP_ERROR(this->get_logger(), "Gagal inisialisasi port: %s",
+                   port.c_str());
     }
 
     // Timer polling serial (100 Hz / 10 ms)
     last_time_ = this->now();
-    timer_ = this->create_wall_timer(
-      std::chrono::milliseconds(10),
-      std::bind(&Esp32BridgeNode::readSerial, this)
-    );
+    timer_ =
+        this->create_wall_timer(std::chrono::milliseconds(10),
+                                std::bind(&Esp32BridgeNode::readSerial, this));
   }
 
   ~Esp32BridgeNode() {
-    if (serial_fd_ >= 0) close(serial_fd_);
+    if (serial_fd_ >= 0)
+      close(serial_fd_);
   }
 
 private:
   bool setupSerial(const std::string &port, int baud) {
     serial_fd_ = open(port.c_str(), O_RDWR | O_NOCTTY | O_NDELAY);
-    if (serial_fd_ < 0) return false;
+    if (serial_fd_ < 0)
+      return false;
 
     struct termios tty;
     tcgetattr(serial_fd_, &tty);
-    
+
     speed_t speed = (baud == 921600) ? B921600 : B115200;
     cfsetispeed(&tty, speed);
     cfsetospeed(&tty, speed);
@@ -67,14 +72,17 @@ private:
   }
 
   void cmdVelCallback(const geometry_msgs::msg::Twist::SharedPtr msg) {
-    if (serial_fd_ < 0) return;
+    if (serial_fd_ < 0)
+      return;
     // Format command ke ESP32: "CMD,<linear_x>,<angular_z>\n"
-    std::string cmd = "CMD," + std::to_string(msg->linear.x) + "," + std::to_string(msg->angular.z) + "\n";
+    std::string cmd = "CMD," + std::to_string(msg->linear.x) + "," +
+                      std::to_string(msg->angular.z) + "\n";
     write(serial_fd_, cmd.c_str(), cmd.length());
   }
 
   void readSerial() {
-    if (serial_fd_ < 0) return;
+    if (serial_fd_ < 0)
+      return;
 
     char buf[256];
     int n = read(serial_fd_, buf, sizeof(buf) - 1);
@@ -92,8 +100,8 @@ private:
   }
 
   void parseLine(const std::string &line) {
-    // Format expected from ESP32: 
-    // DATA,ax,ay,az,gx,gy,gz,v_left,v_right
+    // Format expected from ESP32:
+    // DATA,ax, ay, az, gx, gy, gz, v_l, v_r
     std::stringstream ss(line);
     std::string tag;
     std::getline(ss, tag, ',');
@@ -102,19 +110,33 @@ private:
       float ax, ay, az, gx, gy, gz, v_l, v_r;
       std::string val;
       try {
-        std::getline(ss, val, ','); ax = std::stof(val);
-        std::getline(ss, val, ','); ay = std::stof(val);
-        std::getline(ss, val, ','); az = std::stof(val);
-        std::getline(ss, val, ','); gx = std::stof(val);
-        std::getline(ss, val, ','); gy = std::stof(val);
-        std::getline(ss, val, ','); gz = std::stof(val);
-        std::getline(ss, val, ','); v_l = std::stof(val); // rad/s atau m/s
-        std::getline(ss, val, ','); v_r = std::stof(val);
-      } catch (...) { return; }
+        std::getline(ss, val, ',');
+        ax = std::stof(val);
+        std::getline(ss, val, ',');
+        ay = std::stof(val);
+        std::getline(ss, val, ',');
+        az = std::stof(val);
+        std::getline(ss, val, ',');
+        gx = std::stof(val);
+        std::getline(ss, val, ',');
+        gy = std::stof(val);
+        std::getline(ss, val, ',');
+        gz = std::stof(val);
+        std::getline(ss, val, ',');
+        v_l = std::stof(val); // rad/s atau m/s
+        std::getline(ss, val, ',');
+        v_r = std::stof(val);
+      } catch (...) {
+        return;
+      }
 
       auto current_time = this->now();
       double dt = (current_time - last_time_).seconds();
       last_time_ = current_time;
+
+      if (dt <= 0.0 || dt > 0.5) {
+        return;
+      }
 
       // Publish IMU
       auto imu_msg = sensor_msgs::msg::Imu();
@@ -126,14 +148,28 @@ private:
       imu_msg.angular_velocity.x = gx;
       imu_msg.angular_velocity.y = gy;
       imu_msg.angular_velocity.z = gz;
+      // value awal perkiraan, bukan hasil karakterisasi sensor
+      imu_msg.linear_acceleration_covariance[0] = 0.04;
+      imu_msg.linear_acceleration_covariance[4] = 0.04;
+      imu_msg.linear_acceleration_covariance[8] = 0.04;
+
+      imu_msg.angular_velocity_covariance[0] = 0.02;
+      imu_msg.angular_velocity_covariance[4] = 0.02;
+      imu_msg.angular_velocity_covariance[8] = 0.02;
       imu_pub_->publish(imu_msg);
 
       // Hitung & Publish Odometry (Differential Drive)
-      // TODO: Update SOON (use omniwheel)
-      double wheel_radius = 0.033; // 33 mm radius roda (omniwheel)
-      double wheel_base = 0.16;   // 160 mm jarak antar roda
-      double vx = ((v_r + v_l) / 2.0) * wheel_radius;
-      double vth = ((v_r - v_l) / wheel_base) * wheel_radius;
+      // ESP32 mengirim wheel RPM.
+      constexpr double wheel_radius = 0.03;
+      constexpr double wheel_base = 0.20;
+
+      const double omega_left = v_l * (2.0 * M_PI / 60.0);
+
+      const double omega_right = v_r * (2.0 * M_PI / 60.0);
+
+      const double vx = wheel_radius * (omega_right + omega_left) / 2.0;
+
+      const double vth = wheel_radius * (omega_right - omega_left) / wheel_base;
 
       x_ += (vx * std::cos(th_)) * dt;
       y_ += (vx * std::sin(th_)) * dt;
@@ -163,7 +199,7 @@ private:
   double x_, y_, th_;
 };
 
-int main(int argc, char** argv) {
+int main(int argc, char **argv) {
   rclcpp::init(argc, argv);
   rclcpp::spin(std::make_shared<Esp32BridgeNode>());
   rclcpp::shutdown();
