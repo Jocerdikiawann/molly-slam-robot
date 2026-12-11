@@ -4,6 +4,31 @@ A personal repository dedicated to my learning journey in robotics using **ROS2 
 
 After years of diving deep into software engineering down to the low-level programming stage, I wanted to taste something new just for fun. Built upon my existing programming fundamentals, this project is my sandbox to explore and understand the intricate mutual bridge between electronic hardware and software logic.
 
+### Diagram :
+```mermaid
+flowchart TD
+    A["Pengguna: instruksi suara"] --> B["Voice / NLP di laptop"]
+    B --> C["Structured Task"]
+    C --> D["Task Planner & Validation"]
+    D --> E["Peta 3D / Semantic Map"]
+    E --> F["Navigation Goal"]
+    F --> G["Nav2"]
+    G --> H["/cmd_vel"]
+    H --> I["ROS 2 di Raspberry Pi"]
+    I --> J["ESP32 Bridge"]
+    J --> K["PID + Motor Driver"]
+    K --> L["Robot bergerak"]
+
+    M["Camera 3"] --> N["Visual Perception / SLAM"]
+    O["RPLIDAR"] --> P["Laser Scan"]
+    Q["Encoder + IMU"] --> R["Odometry / Motion"]
+    N --> E
+    P --> E
+    R --> E
+
+    L --> R
+```
+
 ### Software :
 - ROS 2 Jazzy
 - Ubuntu 24.0
