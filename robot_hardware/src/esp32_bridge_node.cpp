@@ -143,6 +143,15 @@ private:
     std::array<double, 8> data{};
 
     if (!parseData(line, data)) {
+      RCLCPP_WARN_THROTTLE(get_logger(), *get_clock(), 3000,
+                           "Serial RX (not valid DATA): [%s]", line.c_str());
+      return;
+    }
+
+    RCLCPP_INFO_THROTTLE(get_logger(), *get_clock(), 3000,
+                         "Valid ESP32 DATA received");
+
+    if (!parseData(line, data)) {
       // ignore DBG, startup messages and malformed data
       return;
     }
