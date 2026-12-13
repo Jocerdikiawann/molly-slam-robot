@@ -1,6 +1,6 @@
 esp32_bridge_node:
   ros__parameters:
-    port: "/dev/ttyUSB0"
+    port: "/dev/ttyUSB1"
     baudrate: 115200
 
     wheel_radius: 0.03

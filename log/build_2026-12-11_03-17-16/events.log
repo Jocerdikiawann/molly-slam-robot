@@ -1,0 +1,601 @@
+[0.000000] (-) TimerEvent: {}
+[0.001527] (-) JobUnselected: {'identifier': 'core_slam'}
+[0.001652] (-) JobUnselected: {'identifier': 'robot_bringup'}
+[0.001728] (robot_hardware) JobQueued: {'identifier': 'robot_hardware', 'dependencies': OrderedDict()}
+[0.001892] (robot_hardware) JobStarted: {'identifier': 'robot_hardware'}
+[0.046754] (robot_hardware) JobProgress: {'identifier': 'robot_hardware', 'progress': 'cmake'}
+[0.049693] (robot_hardware) Command: {'cmd': ['/usr/bin/cmake', '/home/molly/workspace/molly-slam-robot/robot_hardware', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/molly/workspace/molly-slam-robot/install/robot_hardware'], 'cwd': '/home/molly/workspace/molly-slam-robot/build/robot_hardware', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'molly', 'SSH_CLIENT': '10.96.36.129 52940 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/home/molly', 'OLDPWD': '/home/molly/workspace', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'molly', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/molly/workspace/molly-slam-robot/build/robot_hardware', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '10.96.36.129 52940 10.96.36.10 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy'}), 'shell': False}
+[0.099313] (-) TimerEvent: {}
+[0.200147] (-) TimerEvent: {}
+[0.300981] (-) TimerEvent: {}
+[0.401864] (-) TimerEvent: {}
+[0.502574] (-) TimerEvent: {}
+[0.603364] (-) TimerEvent: {}
+[0.704279] (-) TimerEvent: {}
+[0.804987] (-) TimerEvent: {}
+[0.905861] (-) TimerEvent: {}
+[1.006773] (-) TimerEvent: {}
+[1.107715] (-) TimerEvent: {}
+[1.208547] (-) TimerEvent: {}
+[1.286061] (robot_hardware) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[1.308721] (-) TimerEvent: {}
+[1.409408] (-) TimerEvent: {}
+[1.510230] (-) TimerEvent: {}
+[1.611220] (-) TimerEvent: {}
+[1.712244] (-) TimerEvent: {}
+[1.813139] (-) TimerEvent: {}
+[1.914129] (-) TimerEvent: {}
+[2.014994] (-) TimerEvent: {}
+[2.110946] (robot_hardware) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[2.115202] (-) TimerEvent: {}
+[2.215907] (-) TimerEvent: {}
+[2.216606] (robot_hardware) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.316148] (-) TimerEvent: {}
+[2.416894] (-) TimerEvent: {}
+[2.517545] (-) TimerEvent: {}
+[2.618229] (-) TimerEvent: {}
+[2.718884] (-) TimerEvent: {}
+[2.740790] (robot_hardware) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.775741] (robot_hardware) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.777585] (robot_hardware) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.779927] (robot_hardware) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.819097] (-) TimerEvent: {}
+[2.832665] (robot_hardware) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.919306] (-) TimerEvent: {}
+[3.019983] (-) TimerEvent: {}
+[3.120688] (-) TimerEvent: {}
+[3.221418] (-) TimerEvent: {}
+[3.322170] (-) TimerEvent: {}
+[3.324191] (robot_hardware) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.360277] (robot_hardware) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.361359] (robot_hardware) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.363156] (robot_hardware) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.394005] (robot_hardware) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[3.422337] (-) TimerEvent: {}
+[3.522933] (-) TimerEvent: {}
+[3.623495] (-) TimerEvent: {}
+[3.724046] (-) TimerEvent: {}
+[3.824578] (-) TimerEvent: {}
+[3.925192] (-) TimerEvent: {}
+[4.025792] (-) TimerEvent: {}
+[4.079789] (robot_hardware) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[4.126110] (-) TimerEvent: {}
+[4.226678] (-) TimerEvent: {}
+[4.327617] (-) TimerEvent: {}
+[4.428910] (-) TimerEvent: {}
+[4.529567] (-) TimerEvent: {}
+[4.557967] (robot_hardware) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[4.629724] (-) TimerEvent: {}
+[4.730327] (-) TimerEvent: {}
+[4.830901] (-) TimerEvent: {}
+[4.841011] (robot_hardware) StdoutLine: {'line': b'-- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[4.931080] (-) TimerEvent: {}
+[5.031660] (-) TimerEvent: {}
+[5.132259] (-) TimerEvent: {}
+[5.156538] (robot_hardware) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[5.232435] (-) TimerEvent: {}
+[5.251822] (robot_hardware) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[5.332611] (-) TimerEvent: {}
+[5.375647] (robot_hardware) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.432888] (-) TimerEvent: {}
+[5.498927] (robot_hardware) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[5.533051] (-) TimerEvent: {}
+[5.633628] (-) TimerEvent: {}
+[5.734237] (-) TimerEvent: {}
+[5.834829] (-) TimerEvent: {}
+[5.935421] (-) TimerEvent: {}
+[5.971299] (robot_hardware) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[5.996786] (robot_hardware) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 2.2.4 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)\n'}
+[6.035644] (-) TimerEvent: {}
+[6.136286] (-) TimerEvent: {}
+[6.169953] (robot_hardware) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[6.236477] (-) TimerEvent: {}
+[6.337112] (-) TimerEvent: {}
+[6.437692] (-) TimerEvent: {}
+[6.538294] (-) TimerEvent: {}
+[6.560276] (robot_hardware) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[6.638514] (-) TimerEvent: {}
+[6.739120] (-) TimerEvent: {}
+[6.743947] (robot_hardware) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[6.839305] (-) TimerEvent: {}
+[6.873376] (robot_hardware) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[6.939489] (-) TimerEvent: {}
+[6.991013] (robot_hardware) StdoutLine: {'line': b'-- Found tf2_ros: 0.36.22 (/opt/ros/jazzy/share/tf2_ros/cmake)\n'}
+[7.039669] (-) TimerEvent: {}
+[7.140279] (-) TimerEvent: {}
+[7.240876] (-) TimerEvent: {}
+[7.341453] (-) TimerEvent: {}
+[7.441999] (-) TimerEvent: {}
+[7.542574] (-) TimerEvent: {}
+[7.643214] (-) TimerEvent: {}
+[7.743843] (-) TimerEvent: {}
+[7.844437] (-) TimerEvent: {}
+[7.945034] (-) TimerEvent: {}
+[8.045690] (-) TimerEvent: {}
+[8.144753] (robot_hardware) StdoutLine: {'line': b'-- Configuring done (7.8s)\n'}
+[8.145836] (-) TimerEvent: {}
+[8.235276] (robot_hardware) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[8.245995] (-) TimerEvent: {}
+[8.253459] (robot_hardware) StdoutLine: {'line': b'-- Build files have been written to: /home/molly/workspace/molly-slam-robot/build/robot_hardware\n'}
+[8.293130] (robot_hardware) CommandEnded: {'returncode': 0}
+[8.294634] (robot_hardware) JobProgress: {'identifier': 'robot_hardware', 'progress': 'build'}
+[8.296622] (robot_hardware) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/molly/workspace/molly-slam-robot/build/robot_hardware', '--', '-j4', '-l4'], 'cwd': '/home/molly/workspace/molly-slam-robot/build/robot_hardware', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'molly', 'SSH_CLIENT': '10.96.36.129 52940 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/home/molly', 'OLDPWD': '/home/molly/workspace', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'molly', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/molly/workspace/molly-slam-robot/build/robot_hardware', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '10.96.36.129 52940 10.96.36.10 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy'}), 'shell': False}
+[8.346204] (-) TimerEvent: {}
+[8.446937] (-) TimerEvent: {}
+[8.547605] (-) TimerEvent: {}
+[8.555019] (robot_hardware) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/esp32_bridge_node.dir/src/esp32_bridge_node.cpp.o\x1b[0m\n'}
+[8.557969] (robot_hardware) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/esp32_bridge_node.dir/src/serial_transport.cpp.o\x1b[0m\n'}
+[8.560221] (robot_hardware) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/esp32_bridge_node.dir/src/odometry.cpp.o\x1b[0m\n'}
+[8.647916] (-) TimerEvent: {}
+[8.748598] (-) TimerEvent: {}
+[8.849382] (-) TimerEvent: {}
+[8.950040] (-) TimerEvent: {}
+[9.050649] (-) TimerEvent: {}
+[9.151256] (-) TimerEvent: {}
+[9.251966] (-) TimerEvent: {}
+[9.352721] (-) TimerEvent: {}
+[9.453403] (-) TimerEvent: {}
+[9.554169] (-) TimerEvent: {}
+[9.654961] (-) TimerEvent: {}
+[9.755736] (-) TimerEvent: {}
+[9.856742] (-) TimerEvent: {}
+[9.957727] (-) TimerEvent: {}
+[10.058468] (-) TimerEvent: {}
+[10.159319] (-) TimerEvent: {}
+[10.260051] (-) TimerEvent: {}
+[10.360788] (-) TimerEvent: {}
+[10.461451] (-) TimerEvent: {}
+[10.562238] (-) TimerEvent: {}
+[10.662924] (-) TimerEvent: {}
+[10.763519] (-) TimerEvent: {}
+[10.864152] (-) TimerEvent: {}
+[10.964746] (-) TimerEvent: {}
+[11.065373] (-) TimerEvent: {}
+[11.165967] (-) TimerEvent: {}
+[11.266546] (-) TimerEvent: {}
+[11.367224] (-) TimerEvent: {}
+[11.467864] (-) TimerEvent: {}
+[11.568464] (-) TimerEvent: {}
+[11.669200] (-) TimerEvent: {}
+[11.769920] (-) TimerEvent: {}
+[11.870547] (-) TimerEvent: {}
+[11.971200] (-) TimerEvent: {}
+[12.071897] (-) TimerEvent: {}
+[12.172553] (-) TimerEvent: {}
+[12.273266] (-) TimerEvent: {}
+[12.373992] (-) TimerEvent: {}
+[12.474587] (-) TimerEvent: {}
+[12.575273] (-) TimerEvent: {}
+[12.675939] (-) TimerEvent: {}
+[12.776582] (-) TimerEvent: {}
+[12.877337] (-) TimerEvent: {}
+[12.977959] (-) TimerEvent: {}
+[13.078577] (-) TimerEvent: {}
+[13.179268] (-) TimerEvent: {}
+[13.279967] (-) TimerEvent: {}
+[13.380641] (-) TimerEvent: {}
+[13.481294] (-) TimerEvent: {}
+[13.581938] (-) TimerEvent: {}
+[13.682561] (-) TimerEvent: {}
+[13.783235] (-) TimerEvent: {}
+[13.883907] (-) TimerEvent: {}
+[13.984548] (-) TimerEvent: {}
+[14.085244] (-) TimerEvent: {}
+[14.185938] (-) TimerEvent: {}
+[14.286620] (-) TimerEvent: {}
+[14.387302] (-) TimerEvent: {}
+[14.487947] (-) TimerEvent: {}
+[14.588621] (-) TimerEvent: {}
+[14.689371] (-) TimerEvent: {}
+[14.790001] (-) TimerEvent: {}
+[14.890661] (-) TimerEvent: {}
+[14.991358] (-) TimerEvent: {}
+[15.092045] (-) TimerEvent: {}
+[15.192705] (-) TimerEvent: {}
+[15.293369] (-) TimerEvent: {}
+[15.394017] (-) TimerEvent: {}
+[15.494625] (-) TimerEvent: {}
+[15.595317] (-) TimerEvent: {}
+[15.695946] (-) TimerEvent: {}
+[15.796595] (-) TimerEvent: {}
+[15.897343] (-) TimerEvent: {}
+[15.998097] (-) TimerEvent: {}
+[16.098709] (-) TimerEvent: {}
+[16.199400] (-) TimerEvent: {}
+[16.300151] (-) TimerEvent: {}
+[16.400758] (-) TimerEvent: {}
+[16.501425] (-) TimerEvent: {}
+[16.602086] (-) TimerEvent: {}
+[16.702754] (-) TimerEvent: {}
+[16.803488] (-) TimerEvent: {}
+[16.904173] (-) TimerEvent: {}
+[17.004856] (-) TimerEvent: {}
+[17.105477] (-) TimerEvent: {}
+[17.206184] (-) TimerEvent: {}
+[17.306870] (-) TimerEvent: {}
+[17.407487] (-) TimerEvent: {}
+[17.508171] (-) TimerEvent: {}
+[17.608884] (-) TimerEvent: {}
+[17.709561] (-) TimerEvent: {}
+[17.810263] (-) TimerEvent: {}
+[17.910952] (-) TimerEvent: {}
+[18.011597] (-) TimerEvent: {}
+[18.112271] (-) TimerEvent: {}
+[18.212948] (-) TimerEvent: {}
+[18.313579] (-) TimerEvent: {}
+[18.414271] (-) TimerEvent: {}
+[18.514930] (-) TimerEvent: {}
+[18.615578] (-) TimerEvent: {}
+[18.716308] (-) TimerEvent: {}
+[18.816956] (-) TimerEvent: {}
+[18.917577] (-) TimerEvent: {}
+[19.018259] (-) TimerEvent: {}
+[19.118942] (-) TimerEvent: {}
+[19.219570] (-) TimerEvent: {}
+[19.320244] (-) TimerEvent: {}
+[19.420941] (-) TimerEvent: {}
+[19.521616] (-) TimerEvent: {}
+[19.622296] (-) TimerEvent: {}
+[19.710199] (robot_hardware) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[19.711081] (robot_hardware) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27\x1b[m\x1b[K,\n'}
+[19.711516] (robot_hardware) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:175\x1b[m\x1b[K,\n'}
+[19.711968] (robot_hardware) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/molly/workspace/molly-slam-robot/robot_hardware/src/esp32_bridge_node.cpp:1\x1b[m\x1b[K:\n'}
+[19.712369] (robot_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/molly/workspace/molly-slam-robot/robot_hardware/src/esp32_bridge_node.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KEsp32BridgeNode::\x1b[01;32m\x1b[KEsp32BridgeNode\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[19.712737] (robot_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/molly/workspace/molly-slam-robot/robot_hardware/src/esp32_bridge_node.cpp:65:33:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 6 has type \xe2\x80\x98\x1b[01m\x1b[Klong int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[19.713236] (robot_hardware) StderrLine: {'line': b'   65 |       RCLCPP_INFO(get_logger(), \x1b[01;35m\x1b[K"Connected to ESP32: %s @ %d"\x1b[m\x1b[K, port.c_str(),\n'}
+[19.713624] (robot_hardware) StderrLine: {'line': b'      |                                 \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[19.714176] (robot_hardware) StderrLine: {'line': b'   66 |                   \x1b[32m\x1b[Kbaudrate\x1b[m\x1b[K);\n'}
+[19.714555] (robot_hardware) StderrLine: {'line': b'      |                   \x1b[32m\x1b[K~~~~~~~~\x1b[m\x1b[K       \n'}
+[19.714945] (robot_hardware) StderrLine: {'line': b'      |                   \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[19.715300] (robot_hardware) StderrLine: {'line': b'      |                   \x1b[32m\x1b[Klong int\x1b[m\x1b[K\n'}
+[19.715628] (robot_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/molly/workspace/molly-slam-robot/robot_hardware/src/esp32_bridge_node.cpp:65:60:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[19.716094] (robot_hardware) StderrLine: {'line': b'   65 |       RCLCPP_INFO(get_logger(), "Connected to ESP32: %s @ \x1b[01;36m\x1b[K%d\x1b[m\x1b[K", port.c_str(),\n'}
+[19.716561] (robot_hardware) StderrLine: {'line': b'      |                                                           \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[19.717215] (robot_hardware) StderrLine: {'line': b'      |                                                            \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[19.717693] (robot_hardware) StderrLine: {'line': b'      |                                                            \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[19.718290] (robot_hardware) StderrLine: {'line': b'      |                                                           \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[19.722529] (-) TimerEvent: {}
+[19.823255] (-) TimerEvent: {}
+[19.923952] (-) TimerEvent: {}
+[20.024582] (-) TimerEvent: {}
+[20.125266] (-) TimerEvent: {}
+[20.225931] (-) TimerEvent: {}
+[20.326541] (-) TimerEvent: {}
+[20.427270] (-) TimerEvent: {}
+[20.527963] (-) TimerEvent: {}
+[20.628580] (-) TimerEvent: {}
+[20.729252] (-) TimerEvent: {}
+[20.829915] (-) TimerEvent: {}
+[20.930522] (-) TimerEvent: {}
+[21.031209] (-) TimerEvent: {}
+[21.131880] (-) TimerEvent: {}
+[21.232519] (-) TimerEvent: {}
+[21.333222] (-) TimerEvent: {}
+[21.433881] (-) TimerEvent: {}
+[21.534494] (-) TimerEvent: {}
+[21.635164] (-) TimerEvent: {}
+[21.735849] (-) TimerEvent: {}
+[21.836469] (-) TimerEvent: {}
+[21.937134] (-) TimerEvent: {}
+[22.037766] (-) TimerEvent: {}
+[22.138412] (-) TimerEvent: {}
+[22.239031] (-) TimerEvent: {}
+[22.339658] (-) TimerEvent: {}
+[22.440368] (-) TimerEvent: {}
+[22.540987] (-) TimerEvent: {}
+[22.641586] (-) TimerEvent: {}
+[22.742256] (-) TimerEvent: {}
+[22.842929] (-) TimerEvent: {}
+[22.943547] (-) TimerEvent: {}
+[23.044336] (-) TimerEvent: {}
+[23.145211] (-) TimerEvent: {}
+[23.245886] (-) TimerEvent: {}
+[23.346498] (-) TimerEvent: {}
+[23.447165] (-) TimerEvent: {}
+[23.547786] (-) TimerEvent: {}
+[23.648455] (-) TimerEvent: {}
+[23.749229] (-) TimerEvent: {}
+[23.849958] (-) TimerEvent: {}
+[23.950620] (-) TimerEvent: {}
+[24.051329] (-) TimerEvent: {}
+[24.151946] (-) TimerEvent: {}
+[24.252596] (-) TimerEvent: {}
+[24.353331] (-) TimerEvent: {}
+[24.453961] (-) TimerEvent: {}
+[24.554649] (-) TimerEvent: {}
+[24.655341] (-) TimerEvent: {}
+[24.755967] (-) TimerEvent: {}
+[24.856617] (-) TimerEvent: {}
+[24.957305] (-) TimerEvent: {}
+[25.057945] (-) TimerEvent: {}
+[25.158546] (-) TimerEvent: {}
+[25.259225] (-) TimerEvent: {}
+[25.359870] (-) TimerEvent: {}
+[25.460477] (-) TimerEvent: {}
+[25.561161] (-) TimerEvent: {}
+[25.661772] (-) TimerEvent: {}
+[25.762444] (-) TimerEvent: {}
+[25.863132] (-) TimerEvent: {}
+[25.963763] (-) TimerEvent: {}
+[26.064425] (-) TimerEvent: {}
+[26.165079] (-) TimerEvent: {}
+[26.265704] (-) TimerEvent: {}
+[26.366370] (-) TimerEvent: {}
+[26.466983] (-) TimerEvent: {}
+[26.567602] (-) TimerEvent: {}
+[26.668271] (-) TimerEvent: {}
+[26.768927] (-) TimerEvent: {}
+[26.869538] (-) TimerEvent: {}
+[26.970207] (-) TimerEvent: {}
+[27.070900] (-) TimerEvent: {}
+[27.171507] (-) TimerEvent: {}
+[27.272172] (-) TimerEvent: {}
+[27.372788] (-) TimerEvent: {}
+[27.473459] (-) TimerEvent: {}
+[27.574110] (-) TimerEvent: {}
+[27.674716] (-) TimerEvent: {}
+[27.775392] (-) TimerEvent: {}
+[27.876001] (-) TimerEvent: {}
+[27.976702] (-) TimerEvent: {}
+[28.077682] (-) TimerEvent: {}
+[28.178295] (-) TimerEvent: {}
+[28.278915] (-) TimerEvent: {}
+[28.379473] (-) TimerEvent: {}
+[28.480125] (-) TimerEvent: {}
+[28.580751] (-) TimerEvent: {}
+[28.681413] (-) TimerEvent: {}
+[28.782082] (-) TimerEvent: {}
+[28.882674] (-) TimerEvent: {}
+[28.983364] (-) TimerEvent: {}
+[29.083999] (-) TimerEvent: {}
+[29.184611] (-) TimerEvent: {}
+[29.285299] (-) TimerEvent: {}
+[29.385952] (-) TimerEvent: {}
+[29.486589] (-) TimerEvent: {}
+[29.587316] (-) TimerEvent: {}
+[29.688199] (-) TimerEvent: {}
+[29.788874] (-) TimerEvent: {}
+[29.889494] (-) TimerEvent: {}
+[29.990162] (-) TimerEvent: {}
+[30.090788] (-) TimerEvent: {}
+[30.191454] (-) TimerEvent: {}
+[30.292110] (-) TimerEvent: {}
+[30.392722] (-) TimerEvent: {}
+[30.493398] (-) TimerEvent: {}
+[30.594100] (-) TimerEvent: {}
+[30.694885] (-) TimerEvent: {}
+[30.795487] (-) TimerEvent: {}
+[30.896129] (-) TimerEvent: {}
+[30.996705] (-) TimerEvent: {}
+[31.097471] (-) TimerEvent: {}
+[31.198611] (-) TimerEvent: {}
+[31.299427] (-) TimerEvent: {}
+[31.400185] (-) TimerEvent: {}
+[31.500775] (-) TimerEvent: {}
+[31.601418] (-) TimerEvent: {}
+[31.702047] (-) TimerEvent: {}
+[31.802610] (-) TimerEvent: {}
+[31.903232] (-) TimerEvent: {}
+[32.003853] (-) TimerEvent: {}
+[32.104432] (-) TimerEvent: {}
+[32.205059] (-) TimerEvent: {}
+[32.305615] (-) TimerEvent: {}
+[32.406268] (-) TimerEvent: {}
+[32.506953] (-) TimerEvent: {}
+[32.607512] (-) TimerEvent: {}
+[32.708165] (-) TimerEvent: {}
+[32.808759] (-) TimerEvent: {}
+[32.909359] (-) TimerEvent: {}
+[33.009947] (-) TimerEvent: {}
+[33.110511] (-) TimerEvent: {}
+[33.211135] (-) TimerEvent: {}
+[33.311735] (-) TimerEvent: {}
+[33.412368] (-) TimerEvent: {}
+[33.512953] (-) TimerEvent: {}
+[33.613518] (-) TimerEvent: {}
+[33.714201] (-) TimerEvent: {}
+[33.814794] (-) TimerEvent: {}
+[33.915436] (-) TimerEvent: {}
+[34.016019] (-) TimerEvent: {}
+[34.116570] (-) TimerEvent: {}
+[34.217212] (-) TimerEvent: {}
+[34.317770] (-) TimerEvent: {}
+[34.418440] (-) TimerEvent: {}
+[34.519048] (-) TimerEvent: {}
+[34.619631] (-) TimerEvent: {}
+[34.720265] (-) TimerEvent: {}
+[34.820884] (-) TimerEvent: {}
+[34.921484] (-) TimerEvent: {}
+[35.022079] (-) TimerEvent: {}
+[35.122693] (-) TimerEvent: {}
+[35.223353] (-) TimerEvent: {}
+[35.323945] (-) TimerEvent: {}
+[35.424512] (-) TimerEvent: {}
+[35.525149] (-) TimerEvent: {}
+[35.625724] (-) TimerEvent: {}
+[35.726366] (-) TimerEvent: {}
+[35.826954] (-) TimerEvent: {}
+[35.927477] (-) TimerEvent: {}
+[36.028084] (-) TimerEvent: {}
+[36.128670] (-) TimerEvent: {}
+[36.229290] (-) TimerEvent: {}
+[36.329889] (-) TimerEvent: {}
+[36.430445] (-) TimerEvent: {}
+[36.531078] (-) TimerEvent: {}
+[36.631618] (-) TimerEvent: {}
+[36.732251] (-) TimerEvent: {}
+[36.832871] (-) TimerEvent: {}
+[36.933453] (-) TimerEvent: {}
+[37.034100] (-) TimerEvent: {}
+[37.134680] (-) TimerEvent: {}
+[37.235316] (-) TimerEvent: {}
+[37.335930] (-) TimerEvent: {}
+[37.436496] (-) TimerEvent: {}
+[37.537126] (-) TimerEvent: {}
+[37.637722] (-) TimerEvent: {}
+[37.738365] (-) TimerEvent: {}
+[37.838949] (-) TimerEvent: {}
+[37.939531] (-) TimerEvent: {}
+[38.040127] (-) TimerEvent: {}
+[38.140708] (-) TimerEvent: {}
+[38.241338] (-) TimerEvent: {}
+[38.341946] (-) TimerEvent: {}
+[38.442523] (-) TimerEvent: {}
+[38.543138] (-) TimerEvent: {}
+[38.643710] (-) TimerEvent: {}
+[38.744331] (-) TimerEvent: {}
+[38.844945] (-) TimerEvent: {}
+[38.945516] (-) TimerEvent: {}
+[39.046143] (-) TimerEvent: {}
+[39.146743] (-) TimerEvent: {}
+[39.247394] (-) TimerEvent: {}
+[39.347967] (-) TimerEvent: {}
+[39.448535] (-) TimerEvent: {}
+[39.549149] (-) TimerEvent: {}
+[39.649747] (-) TimerEvent: {}
+[39.750421] (-) TimerEvent: {}
+[39.851065] (-) TimerEvent: {}
+[39.951641] (-) TimerEvent: {}
+[40.052292] (-) TimerEvent: {}
+[40.152939] (-) TimerEvent: {}
+[40.253551] (-) TimerEvent: {}
+[40.354181] (-) TimerEvent: {}
+[40.454783] (-) TimerEvent: {}
+[40.555436] (-) TimerEvent: {}
+[40.656064] (-) TimerEvent: {}
+[40.756675] (-) TimerEvent: {}
+[40.857287] (-) TimerEvent: {}
+[40.957891] (-) TimerEvent: {}
+[41.058470] (-) TimerEvent: {}
+[41.159090] (-) TimerEvent: {}
+[41.259670] (-) TimerEvent: {}
+[41.360291] (-) TimerEvent: {}
+[41.460905] (-) TimerEvent: {}
+[41.561491] (-) TimerEvent: {}
+[41.662117] (-) TimerEvent: {}
+[41.762671] (-) TimerEvent: {}
+[41.863287] (-) TimerEvent: {}
+[41.963894] (-) TimerEvent: {}
+[42.064461] (-) TimerEvent: {}
+[42.165028] (-) TimerEvent: {}
+[42.265606] (-) TimerEvent: {}
+[42.366233] (-) TimerEvent: {}
+[42.466770] (-) TimerEvent: {}
+[42.567378] (-) TimerEvent: {}
+[42.667939] (-) TimerEvent: {}
+[42.768486] (-) TimerEvent: {}
+[42.869081] (-) TimerEvent: {}
+[42.969613] (-) TimerEvent: {}
+[43.070226] (-) TimerEvent: {}
+[43.170842] (-) TimerEvent: {}
+[43.271413] (-) TimerEvent: {}
+[43.371970] (-) TimerEvent: {}
+[43.472491] (-) TimerEvent: {}
+[43.573113] (-) TimerEvent: {}
+[43.673680] (-) TimerEvent: {}
+[43.774281] (-) TimerEvent: {}
+[43.874896] (-) TimerEvent: {}
+[43.975464] (-) TimerEvent: {}
+[44.076079] (-) TimerEvent: {}
+[44.176705] (-) TimerEvent: {}
+[44.277650] (-) TimerEvent: {}
+[44.378591] (-) TimerEvent: {}
+[44.479334] (-) TimerEvent: {}
+[44.580054] (-) TimerEvent: {}
+[44.680984] (-) TimerEvent: {}
+[44.781615] (-) TimerEvent: {}
+[44.882244] (-) TimerEvent: {}
+[44.982837] (-) TimerEvent: {}
+[45.083399] (-) TimerEvent: {}
+[45.183972] (-) TimerEvent: {}
+[45.284562] (-) TimerEvent: {}
+[45.385167] (-) TimerEvent: {}
+[45.485724] (-) TimerEvent: {}
+[45.586336] (-) TimerEvent: {}
+[45.686936] (-) TimerEvent: {}
+[45.787549] (-) TimerEvent: {}
+[45.888159] (-) TimerEvent: {}
+[45.988737] (-) TimerEvent: {}
+[46.089324] (-) TimerEvent: {}
+[46.189903] (-) TimerEvent: {}
+[46.290439] (-) TimerEvent: {}
+[46.391010] (-) TimerEvent: {}
+[46.491573] (-) TimerEvent: {}
+[46.592221] (-) TimerEvent: {}
+[46.692789] (-) TimerEvent: {}
+[46.793720] (-) TimerEvent: {}
+[46.894489] (-) TimerEvent: {}
+[46.995103] (-) TimerEvent: {}
+[47.095671] (-) TimerEvent: {}
+[47.196419] (-) TimerEvent: {}
+[47.297449] (-) TimerEvent: {}
+[47.397994] (-) TimerEvent: {}
+[47.498656] (-) TimerEvent: {}
+[47.500935] (robot_hardware) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable esp32_bridge_node\x1b[0m\n'}
+[47.598942] (-) TimerEvent: {}
+[47.699592] (-) TimerEvent: {}
+[47.800362] (-) TimerEvent: {}
+[47.901253] (-) TimerEvent: {}
+[48.001929] (-) TimerEvent: {}
+[48.102703] (-) TimerEvent: {}
+[48.203447] (-) TimerEvent: {}
+[48.304251] (-) TimerEvent: {}
+[48.405070] (-) TimerEvent: {}
+[48.506176] (-) TimerEvent: {}
+[48.607002] (-) TimerEvent: {}
+[48.707923] (-) TimerEvent: {}
+[48.808552] (-) TimerEvent: {}
+[48.909316] (-) TimerEvent: {}
+[49.010001] (-) TimerEvent: {}
+[49.110748] (-) TimerEvent: {}
+[49.211664] (-) TimerEvent: {}
+[49.312258] (-) TimerEvent: {}
+[49.412919] (-) TimerEvent: {}
+[49.513606] (-) TimerEvent: {}
+[49.614525] (-) TimerEvent: {}
+[49.715190] (-) TimerEvent: {}
+[49.815932] (-) TimerEvent: {}
+[49.916734] (-) TimerEvent: {}
+[50.017413] (-) TimerEvent: {}
+[50.118087] (-) TimerEvent: {}
+[50.218686] (-) TimerEvent: {}
+[50.319256] (-) TimerEvent: {}
+[50.419877] (-) TimerEvent: {}
+[50.435568] (robot_hardware) StdoutLine: {'line': b'[100%] Built target esp32_bridge_node\n'}
+[50.484056] (robot_hardware) CommandEnded: {'returncode': 0}
+[50.485856] (robot_hardware) JobProgress: {'identifier': 'robot_hardware', 'progress': 'install'}
+[50.520060] (-) TimerEvent: {}
+[50.528076] (robot_hardware) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/molly/workspace/molly-slam-robot/build/robot_hardware'], 'cwd': '/home/molly/workspace/molly-slam-robot/build/robot_hardware', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'molly', 'SSH_CLIENT': '10.96.36.129 52940 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/home/molly', 'OLDPWD': '/home/molly/workspace', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'molly', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/molly/workspace/molly-slam-robot/build/robot_hardware', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '10.96.36.129 52940 10.96.36.10 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy'}), 'shell': False}
+[50.567574] (robot_hardware) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[50.569289] (robot_hardware) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[50.571143] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/lib/robot_hardware/esp32_bridge_node\n'}
+[50.612980] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/include//robot_hardware/odometry.hpp\n'}
+[50.620240] (-) TimerEvent: {}
+[50.655532] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/include//robot_hardware/serial_transport.hpp\n'}
+[50.698051] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/robot_hardware/config/robot.yaml\n'}
+[50.720436] (-) TimerEvent: {}
+[50.742314] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/ament_index/resource_index/package_run_dependencies/robot_hardware\n'}
+[50.785940] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/ament_index/resource_index/parent_prefix_path/robot_hardware\n'}
+[50.820599] (-) TimerEvent: {}
+[50.829197] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/robot_hardware/environment/ament_prefix_path.sh\n'}
+[50.871680] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/robot_hardware/environment/ament_prefix_path.dsv\n'}
+[50.913635] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/robot_hardware/environment/path.sh\n'}
+[50.920773] (-) TimerEvent: {}
+[50.956079] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/robot_hardware/environment/path.dsv\n'}
+[50.997745] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/robot_hardware/local_setup.bash\n'}
+[51.021009] (-) TimerEvent: {}
+[51.039241] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/robot_hardware/local_setup.sh\n'}
+[51.081061] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/robot_hardware/local_setup.zsh\n'}
+[51.121168] (-) TimerEvent: {}
+[51.123605] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/robot_hardware/local_setup.dsv\n'}
+[51.164924] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/robot_hardware/package.dsv\n'}
+[51.207006] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/ament_index/resource_index/packages/robot_hardware\n'}
+[51.221348] (-) TimerEvent: {}
+[51.248459] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/robot_hardware/cmake/robot_hardwareConfig.cmake\n'}
+[51.291028] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/robot_hardware/cmake/robot_hardwareConfig-version.cmake\n'}
+[51.321532] (-) TimerEvent: {}
+[51.333169] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/molly/workspace/molly-slam-robot/install/robot_hardware/share/robot_hardware/package.xml\n'}
+[51.383098] (robot_hardware) CommandEnded: {'returncode': 0}
+[51.421848] (-) TimerEvent: {}
+[51.480094] (robot_hardware) JobEnded: {'identifier': 'robot_hardware', 'rc': 0}
+[51.482830] (-) EventReactorShutdown: {}
