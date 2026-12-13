@@ -5,6 +5,7 @@ A personal repository dedicated to my learning journey in robotics using **ROS2 
 After years of diving deep into software engineering down to the low-level programming stage, I wanted to taste something new just for fun. Built upon my existing programming fundamentals, this project is my sandbox to explore and understand the intricate mutual bridge between electronic hardware and software logic.
 
 ### Diagram :
+## Flow
 ```mermaid
 flowchart TD
     A["Pengguna: instruksi suara"] --> B["Voice / NLP di laptop"]
@@ -28,6 +29,9 @@ flowchart TD
 
     L --> R
 ```
+## Power Supply
+<img width="936" height="1078" alt="image" src="https://github.com/user-attachments/assets/d4ccb880-3213-4c18-afef-097617fdc9f2" />
+
 
 ### Software :
 - ROS 2 Jazzy
