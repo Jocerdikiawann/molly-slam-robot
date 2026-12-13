@@ -37,6 +37,7 @@ flowchart TD
 - ROS 2 Jazzy
 - Ubuntu 24.0
 - Gazebo (for Simulation)
+- Libcamera checkout ![Cumera documentation](https://github.com/Jocerdikiawann/molly-slam-robot/blob/master/scripts/CUMera.md)
 
 ### Component :
 - RPLIDAR A1M8
