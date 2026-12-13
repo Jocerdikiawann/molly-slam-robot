@@ -1,0 +1,1 @@
+/home/molly/workspace/molly-slam-robot/src/rplidar_ros/launch/rplidar_a2m7_launch.py

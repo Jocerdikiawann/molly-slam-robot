@@ -1,0 +1,5 @@
+[0.000000] (-) TimerEvent: {}
+[0.001374] (-) JobUnselected: {'identifier': 'robot_description'}
+[0.001558] (-) JobUnselected: {'identifier': 'robot_hardware'}
+[0.001631] (-) JobUnselected: {'identifier': 'rplidar_ros'}
+[0.002372] (-) EventReactorShutdown: {}

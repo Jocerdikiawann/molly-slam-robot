@@ -1,0 +1,17 @@
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/robot_description/urdf/molly.urdf.xacro
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/robot_description/launch/description.launch.py
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/ament_index/resource_index/package_run_dependencies/robot_description
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/ament_index/resource_index/parent_prefix_path/robot_description
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/robot_description/environment/ament_prefix_path.sh
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/robot_description/environment/ament_prefix_path.dsv
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/robot_description/environment/path.sh
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/robot_description/environment/path.dsv
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/robot_description/local_setup.bash
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/robot_description/local_setup.sh
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/robot_description/local_setup.zsh
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/robot_description/local_setup.dsv
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/robot_description/package.dsv
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/ament_index/resource_index/packages/robot_description
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/robot_description/cmake/robot_descriptionConfig.cmake
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/robot_description/cmake/robot_descriptionConfig-version.cmake
+/home/molly/workspace/molly-slam-robot/install/robot_description/share/robot_description/package.xml
