@@ -1,0 +1,18 @@
+<package format="3">
+  <name>robot_bringup</name>
+  <version>0.1.0</version>
+  <description>ROS 2 hardware bringup for Molly</description>
+  <maintainer email="molly@example.org">Molly</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>robot_hardware</exec_depend>
+  <exec_depend>robot_description</exec_depend>
+  <exec_depend>rplidar_ros</exec_depend>
+  <exec_depend>camera_ros</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>xacro</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

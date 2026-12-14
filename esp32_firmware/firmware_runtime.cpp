@@ -169,7 +169,7 @@ void firmwareRuntimeUpdate() {
 
   const uint32_t now_us = micros();
 
-  if (now_us - last_control_us >= CONTROL_INTERVAL_MS) {
+  if (now_us - last_control_us >= CONTROL_INTERVAL_US) {
     const float dt = (now_us - last_control_us) / 1000000.0f;
 
     last_control_us = now_us;

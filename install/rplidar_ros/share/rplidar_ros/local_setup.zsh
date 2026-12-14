@@ -1,1 +1,0 @@
-/home/molly/workspace/molly-slam-robot/build/rplidar_ros/ament_cmake_environment_hooks/local_setup.zsh

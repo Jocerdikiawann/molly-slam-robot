@@ -18,4 +18,5 @@ export LD_LIBRARY_PATH="$CAMERA_HOME/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 exec ros2 run camera_ros camera_node --ros-args \
     -p width:=640 \
     -p height:=480 \
-    -p format:=XRGB8888
+    -p format:=XRGB8888 \
+    -p frame_id:=camera_optical_frame
