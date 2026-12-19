@@ -1,0 +1,13 @@
+<package format="3">
+  <name>robot_slam</name>
+  <version>0.1.0</version>
+  <description>Online 2D mapping for Molly</description>
+  <maintainer email="molly@example.org">Molly</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>slam_toolbox</exec_depend>
+  <exec_depend>robot_bringup</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>
