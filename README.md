@@ -59,3 +59,4 @@ flowchart TD
 ### Additional Note
 - ![Mapping PIN](https://github.com/Jocerdikiawann/molly-slam-robot/blob/master/mapping_pin.md)
 - ![Remember Note](https://github.com/Jocerdikiawann/molly-slam-robot/blob/master/note.md)
+- ![Camera documentation](https://github.com/Jocerdikiawann/molly-slam-robot/blob/master/scripts/CUMera.md)
