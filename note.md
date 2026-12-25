@@ -7,6 +7,7 @@
 | Strapping Pins (Booting) |	0, 2, 5, 12, 15 |	Menentukan mode boot ESP32 saat pertama dinyalakan. Hindari memasang beban yang menarik pin ini ke HIGH/LOW saat startup karena bisa menyebabkan ESP32 gagal menyala / stuck di flash mode. |
 | Flash Memory Internal |	6, 7, 8, 9, 10, 11	| Terhubung langsung ke chip memory flash onboard. Mengakses pin ini akan membuat program langsung crash/reboot. |
 | General Purpose (Bebas)	| 4, 13, 14, 16, 17, 18, 19, 21, 22, 23, 25, 26, 27, 32, 33	| Pin standar yang fleksibel untuk PWM, SPI, I2C, UART, atau Digital I/O. |
+| I2C | 21, 22 | I2C pin |
 
 ### Command
 
@@ -32,7 +33,7 @@ Additional Params :
 
 Example
 ```shell
-ros2 launch robot_bringup robot.launch.py camera:=false hardware_port:=/dev/ttyUSB0 lidar_port:=/dev/ttyUSB1
+ros2 launch robot_bringup robot.launch.py camera:=false hardware_port:='/dev/ttyUSB0' lidar_port:='/dev/ttyUSB1'
 ```
 
 4. EKF Running
