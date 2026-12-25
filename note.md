@@ -40,3 +40,9 @@ ros2 launch robot_bringup robot.launch.py camera:=false hardware_port:='/dev/tty
 ```shell
 ros2 launch molly_localization ekf.launch.py
 ```
+
+5. Build package
+```shell
+colcon build --packages-select package_name --symlink-install
+```
+Replace package_name dengan package yang mau dibuild, contoh: robot_bringup
