@@ -56,3 +56,6 @@ flowchart TD
 - Lion baterai 18650 (2 Buah)
 - IMU GY-85
 
+### Additional Note
+- ![Mapping PIN](https://github.com/Jocerdikiawann/molly-slam-robot/blob/master/mapping_pin.md)
+- ![Remember Note](https://github.com/Jocerdikiawann/molly-slam-robot/blob/master/note.md)
