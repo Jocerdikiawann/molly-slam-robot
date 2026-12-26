@@ -1,0 +1,120 @@
+diff --git a/molly_localization/config/ekf_gyro.yaml b/molly_localization/config/ekf_gyro.yaml
+new file mode 100644
+index 0000000..756bd2c
+--- /dev/null
++++ b/molly_localization/config/ekf_gyro.yaml
+@@ -0,0 +1,32 @@
++ekf_filter_node:
++  ros__parameters:
++    frequency: 30.0
++    sensor_timeout: 0.2
++    two_d_mode: true
++    predict_to_current_time: false
++    publish_tf: false
++    print_diagnostics: true
++    world_frame: odom
++    odom_frame: odom
++    base_link_frame: base_link
++    map_frame: map
++    # Vx, Vy (kendala lateral nol) dan laju yaw dari encoder
++    odom0: /odom
++    odom0_config: [false, false, false,
++                   false, false, false,
++                   true,  true,  false,
++                   false, false, true,
++                   false, false, false]
++    odom0_queue_size: 10
++    # Gyro tiga sumbu di frame sensor. TF memutar vektor ke base_link.
++    # two_d_mode membatasi roll dan pitch. Orientasi dan akselerasi diabaikan.
++    imu0: /imu/data_raw
++    imu0_config: [false, false, false,
++                  false, false, false,
++                  false, false, false,
++                  true,  true,  true,
++                  false, false, false]
++    imu0_differential: false
++    imu0_relative: false
++    imu0_queue_size: 10
++    use_control: false
+diff --git a/robot_bringup/launch/robot.launch.py b/robot_bringup/launch/robot.launch.py
+index 7b838e4..d313da3 100644
+--- a/robot_bringup/launch/robot.launch.py
++++ b/robot_bringup/launch/robot.launch.py
+@@ -14,6 +14,9 @@ def start(context):
+         return LaunchConfiguration(key).perform(context)
+ 
+     enabled = {key: value(key) == 'true' for key in ('hardware', 'lidar', 'camera')}
++    mode = value('ekf_mode')
++    if mode != 'off' and not enabled['hardware']:
++        raise RuntimeError('EKF di launch ini memerlukan hardware:=true')
+     ports = {}
+     for key in ('hardware', 'lidar'):
+         if enabled[key]:
+@@ -33,7 +36,18 @@ def start(context):
+         actions.append(Node(
+             package='robot_hardware', executable='esp32_bridge_node',
+             name='esp32_bridge_node', output='screen',
+-            parameters=[str(config), {'port': str(ports['hardware'])}]))
++            parameters=[str(config), {'port': str(ports['hardware']),
++                                      'publish_tf': mode != 'active'}]))
++
++    if mode in ('compare', 'active'):
++        cfg = (Path(get_package_share_directory('molly_localization'))
++               / 'config' / 'ekf_gyro.yaml')
++        if not cfg.is_file():
++            raise RuntimeError(f'Konfigurasi EKF tidak ditemukan di {cfg}')
++        actions.append(Node(
++            package='robot_localization', executable='ekf_node',
++            name='ekf_filter_node', output='screen',
++            parameters=[str(cfg), {'publish_tf': mode == 'active'}]))
+ 
+     if enabled['lidar']:
+         directory = Path(get_package_prefix('rplidar_ros')) / 'lib' / 'rplidar_ros'
+@@ -66,6 +80,9 @@ def generate_launch_description():
+     options = [DeclareLaunchArgument(k, default_value='true', choices=['true', 'false'])
+                for k in ('hardware', 'lidar', 'camera')]
+     return LaunchDescription(options + [
++        DeclareLaunchArgument('ekf_mode', default_value='off',
++                              choices=['off', 'compare', 'active'],
++                              description='Gunakan compare/active hanya setelah validasi imu_joint.'),
+         DeclareLaunchArgument('hardware_port', default_value='/dev/ttyUSB1'),
+         DeclareLaunchArgument('lidar_port', default_value='/dev/ttyUSB0'),
+         DeclareLaunchArgument('camera_lib', default_value='~/workspace/molly-camera/install/lib'),
+diff --git a/robot_bringup/package.xml b/robot_bringup/package.xml
+index f287f03..06bd252 100644
+--- a/robot_bringup/package.xml
++++ b/robot_bringup/package.xml
+@@ -14,5 +14,7 @@
+   <exec_depend>camera_ros</exec_depend>
+   <exec_depend>robot_state_publisher</exec_depend>
+   <exec_depend>xacro</exec_depend>
++  <exec_depend>robot_localization</exec_depend>
++  <exec_depend>molly_localization</exec_depend>
+   <export><build_type>ament_cmake</build_type></export>
+ </package>
+diff --git a/robot_hardware/src/esp32_bridge_node.cpp b/robot_hardware/src/esp32_bridge_node.cpp
+index 546bcc3..b53151b 100644
+--- a/robot_hardware/src/esp32_bridge_node.cpp
++++ b/robot_hardware/src/esp32_bridge_node.cpp
+@@ -56,7 +56,9 @@ public:
+                   std::placeholders::_1));
+ 
+     // TF broadcaster
+-    tf_broadcaster_ = std::make_unique<tf2_ros::TransformBroadcaster>(*this);
++    if (this->declare_parameter<bool>("publish_tf", true)) {
++      tf_broadcaster_ = std::make_unique<tf2_ros::TransformBroadcaster>(*this);
++    }
+ 
+     // Serial
+     if (!serial_.openPort(port, baudrate)) {
+@@ -261,6 +263,10 @@ private:
+ 
+     odom_pub_->publish(odom_msg);
+ 
++    if (!tf_broadcaster_) {
++      return;
++    }
++
+     // TF: odom -> base_link
+     geometry_msgs::msg::TransformStamped transform;
+ 
