@@ -46,3 +46,15 @@ ros2 launch molly_localization ekf.launch.py
 colcon build --packages-select package_name --symlink-install
 ```
 Replace package_name dengan package yang mau dibuild, contoh: robot_bringup
+
+6. Teleport Keyboard
+```shell
+ros2 run teleop_twist_keyboard teleop_twist_keyboard   --ros-args   -p speed:=0.09   -p turn:=0.45   -p stamped:=false
+```
+
+
+
+
+
+
+
